@@ -1,0 +1,15 @@
+#### Contents of this wiki
+----
+
+##### [Home](https://github.com/projectopenvcik/openVCIK/wiki/Home)<br>
+##### [About](https://github.com/projectopenvcik/openVCIK/wiki/About)<br>
+##### The Kit<br>
+* Hardware setup
+* Software setup
+
+##### The Framework<br>
+##### Documentation<br>
+##### API Docs<br>
+##### Publications
+
+
