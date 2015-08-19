@@ -7,4 +7,4 @@
 ##### The Framework<br>
 ##### Documentation<br>
 ##### API Docs<br>
-##### Publication
+##### Publications
