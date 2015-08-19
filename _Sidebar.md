@@ -1,9 +1,9 @@
-#### [About](https://github.com/projectopenvcik/openVCIK/wiki/About)<br>
-#### The Kit<br>
+##### [About](https://github.com/projectopenvcik/openVCIK/wiki/About)<br>
+##### The Kit<br>
 * Hardware setup
 * Software setup
 
-#### The Framework<br>
-#### Documentation<br>
-#### API Docs<br>
-#### Publication
+##### The Framework<br>
+##### Documentation<br>
+##### API Docs<br>
+##### Publication
