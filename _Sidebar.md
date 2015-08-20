@@ -10,6 +10,12 @@
 ##### The Framework<br>
 ##### Documentation<br>
 ##### API Docs<br>
+* OpenVCIK library
+* Sub modules
+  * Data Queue
+  * Serial Communication
+  * Speech Recognition
+
 ##### Publications
 
 
