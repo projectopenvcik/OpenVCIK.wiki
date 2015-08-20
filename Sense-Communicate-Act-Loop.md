@@ -1,0 +1,3 @@
+The Sense-Communicate-Act Loop defines the complete functional scope of the HAL i.e. the Firmware. 
+
+To update... 
