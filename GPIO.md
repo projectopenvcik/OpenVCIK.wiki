@@ -15,9 +15,9 @@ enum Type{DIGITAL_IN = 0, DIGITAL_IN_PULLUP, DIGITAL_OUT}
 ```
 
 Type - Pin mode types 
-* DIGITAL_IN - digital input mode
-* DIGITAL_IN_PULLUP - digital input with pullup
-* DIGITAL_OUT - digital output mode
+* ```DIGITAL_IN``` - digital input mode
+* ```DIGITAL_IN_PULLUP``` - digital input with pullup
+* ```DIGITAL_OUT``` - digital output mode
 
 ### Public member functions
 
@@ -31,7 +31,7 @@ Constructor - initializes the pins and other variables
 ```C++
 void setType(byte pin, Type type)
 ```
-Allows setting of the type i.e. INPUT or OUTPUT of an individual GPIO pin  
+Allows setting of the type i.e. INPUT or OUTPUT of an individual GPIO pin.    
 <b>Arguments: </b>  
 * pin (Type: ```byte```) - the GPIO pin number 
 * type(Type: ```Type```) - type to be set for the pins  
@@ -43,7 +43,7 @@ Allows setting of the type i.e. INPUT or OUTPUT of an individual GPIO pin
 void setType(byte from, byte to, Type type)
 ```
 
-Allows setting of the type i.e. INPUT or OUTPUT of a range of GPIO pins
+Allows setting of the type i.e. INPUT or OUTPUT of a range of GPIO pins.  
 <b>Arguments </b>  
 * from (Type: ```byte```) - starting GPIO pin number
 * to (Type: ```byte```) - ending GPIO pin number
@@ -56,7 +56,7 @@ Allows setting of the type i.e. INPUT or OUTPUT of a range of GPIO pins
 void writeDigital(byte from, byte to, boolean value)
 ```
 
-Set/Reset a range of GPIO pins in digital mode
+Set/Reset a range of GPIO pins in digital mode.  
 <b>Arguments: </b>  
 * from (Type: ```byte```) - starting GPIO pin number
 * to (Type: ```byte```) - ending GPIO pin number
@@ -68,7 +68,7 @@ Set/Reset a range of GPIO pins in digital mode
 
 void writeDigital(byte pin, boolean value)
 ```
-Set/Reset an individual GPIO in digital mode
+Set/Reset an individual GPIO in digital mode.  
 <b>Arguments: </b>  
 * pin (Type: ```byte```) - the GPIO pin number
 * value (Type: ```boolean```) - High / low
@@ -80,7 +80,7 @@ Set/Reset an individual GPIO in digital mode
 void writePWM(byte from, byte to, byte value)
 ```
 
-Set/Reset a range of GPIO pins in PWM mode
+Set/Reset a range of GPIO pins in PWM mode.  
 <b>Arguments: </b>  
 * from (Type: ```byte```) - starting GPIO pin number
 * to (Type: ```byte```) - ending GPIO pin number
@@ -93,7 +93,7 @@ Set/Reset a range of GPIO pins in PWM mode
 void writePWM(byte pin, boolean value)
 ```
 
-Set/Reset an individual GPIO in PWM mode
+Set/Reset an individual GPIO in PWM mode.  
 <b>Arguments: </b>  
 * pin (Type: ```byte```) - the GPIO pin number
 * value (Type: ```byte```) - PWM Value (0-255)
