@@ -16,11 +16,11 @@
   * [Data Queue](https://github.com/projectopenvcik/OpenVCIK/wiki/Data-Queue)
   * [Serial Communication](https://github.com/projectopenvcik/OpenVCIK/wiki/Serial-Communication)
 * OpenVCIK Firmware
-  * Sense-Communicate-Act Loop
-  * Sensors
-  * GPIO
-  * RRIWheelchair
-  * Utility Functions 
+  * [Sense-Communicate-Act Loop](https://github.com/projectopenvcik/OpenVCIK/wiki/Sense-Communicate-Act-Loop)
+  * [Sensors](https://github.com/projectopenvcik/OpenVCIK/wiki/Sensors)
+  * [GPIO](https://github.com/projectopenvcik/OpenVCIK/wiki/GPIO)
+  * [RRIWheelchair](https://github.com/projectopenvcik/OpenVCIK/wiki/RRI-Wheelchair)
+  * [Utility Functions](https://github.com/projectopenvcik/OpenVCIK/wiki/Utility-Functions)
     
 
 ##### Publications
