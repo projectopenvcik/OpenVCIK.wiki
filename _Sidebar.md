@@ -10,7 +10,7 @@
 ##### The Framework<br>
 ##### Documentation<br>
 ##### API Docs<br>
-* OpenVCIK Services
+* [OpenVCIK Services](https://github.com/projectopenvcik/OpenVCIK/wiki/OpenVCIK-Services)
 * Sub modules
   * Data Queue 
   * Serial Communication
