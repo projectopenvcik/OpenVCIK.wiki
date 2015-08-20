@@ -12,9 +12,14 @@
 ##### API Docs<br>
 * [OpenVCIK Services](https://github.com/projectopenvcik/OpenVCIK/wiki/OpenVCIK-Services)
 * Sub modules
-  * Data Queue 
-  * Serial Communication
-  * Speech Recognition 
+  * [Speech Recognition](https://github.com/projectopenvcik/OpenVCIK/wiki/Speech-Recognition)
+  * [Data Queue](https://github.com/projectopenvcik/OpenVCIK/wiki/Data-Queue)
+  * [Serial Communication](https://github.com/projectopenvcik/OpenVCIK/wiki/Serial-Communication)
+* OpenVCIK Firmware
+  * Sensors
+  * GPIO
+  * RRIWheelchair
+  * Utility Functions  
 
 ##### Publications
 
