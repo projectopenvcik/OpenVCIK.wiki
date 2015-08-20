@@ -1,4 +1,4 @@
-### D'[
+### Description
 
 This class implements reading and writing to/from serial ports with most common settings to be used by the ```openVCIKServices.hpp```. It allows :  
 * setting of the BAUD RATE for INPUT and OUTPUT
@@ -9,6 +9,7 @@ This class implements reading and writing to/from serial ports with most common 
 ```C++
 #include "openVCIKSerialComm.hpp"
 ```
+
 
 ### Namespace
 
