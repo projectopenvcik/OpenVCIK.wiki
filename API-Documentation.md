@@ -1,1 +1,0 @@
-### The OpenVCIK library APIs are documented in this secion
