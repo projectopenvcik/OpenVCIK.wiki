@@ -1,6 +1,11 @@
 ### Description
-This class implements a circular queue using dynamically allocated arrays. It has its own Mutex and Locking Mechanism for concurrent access by two threads. (Note: Not yet tested with more than two threads)
+This class implements a circular queue using dynamically allocated arrays. It has its own Mutex and Locking Mechanism for concurrent access by two threads. This class is internally used by the ```openVCIKServices.hpp``` for speech and sensor data queue.
 
+### Include
+
+```C++
+#include "openVCIKDataQueue.hpp"
+```
 
 ### Namespace
 
