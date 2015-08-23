@@ -7,11 +7,13 @@
 * Hardware setup
 * Software setup
 
-##### Getting startedk<br>
+##### Getting started<br>
 * Understanding the Framework
-* Knowing some specific Types
+* Some specific Types
+* Sensor data  and command formats
 * Your first OpenVCIK application
-* How to write more sophisticated and complete OpenVCIK applications
+* How to write more sophisticated OpenVCIK applications
+* Some use cases
 
 ##### API Docs<br>
 * [OpenVCIK Services](https://github.com/projectopenvcik/OpenVCIK/wiki/OpenVCIK-Services)
@@ -28,5 +30,4 @@
     
 
 ##### Publications
-
 
