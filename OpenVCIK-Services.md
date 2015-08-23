@@ -1,11 +1,5 @@
 The <b>OpenVCIK Services APIs</b> form the main library for using the Kit. These APIs bundled in ```Services``` class can be included using ``` #inlcude "openVCIKService.hpp"```. They form the main interface for an application Programmer to quickly write tasks (see Documentations section) on top of the<b> OpenVCIK Framework </b>and use the Kit for voice based control applications. 
 
-----
-
-### Use these intuitive APIs to "provide ears to your devices".... Enjoy!!!
-
-----
-
 ### Description
 
 This class implements the openVCIKServices Library APIs which are used to avail all the services, queues, sensor data by the applications built on/for the OpenVCIK. 
