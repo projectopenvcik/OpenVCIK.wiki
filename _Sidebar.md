@@ -7,8 +7,12 @@
 * Hardware setup
 * Software setup
 
-##### The Framework<br>
-##### Documentation<br>
+##### Getting startedk<br>
+* Understanding the Framework
+* Knowing some specific Types
+* Your first OpenVCIK application
+* How to write more sophisticated and complete OpenVCIK applications
+
 ##### API Docs<br>
 * [OpenVCIK Services](https://github.com/projectopenvcik/OpenVCIK/wiki/OpenVCIK-Services)
 * Sub modules
